@@ -1,7 +1,7 @@
 metric,value
-rows_timeseries,209051
+rows_timeseries,209280
 festivals,1699
 negative_daily_delta_count,0
 missing_views_count,1
 edition_reset_count,4
-latest_observation_date,2026-12-05
+latest_observation_date,2026-12-06
